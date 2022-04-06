@@ -1,3 +1,3 @@
-vitorcheung@gmail.com \n
+vitorcheung@gmail.com /n
 annaandrade@id.uff.br
 
